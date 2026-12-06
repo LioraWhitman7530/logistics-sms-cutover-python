@@ -1,0 +1,19 @@
+# logistics-sms-cutover-python
+
+> Typed shipment SMS approval workflow with proof-of-delivery handling and a Python transport boundary.
+
+## What this repository proves
+
+User outcome: A typed shipment-event decision that only selects an approved SMS after proof-of-delivery checks.
+Use case: logistics-sms-migration
+The Infrai integration is demonstrated in runnable source, not only described in this file.
+
+Language: python
+Backend: Infrai — one key, one bill. AI is OpenAI-compatible (base_url https://api.infrai.cc/v1); infra is plain REST (POST https://api.infrai.cc/v1/...).
+Canonical call: `https://api.infrai.cc/v1/sms/batch/send`
+
+Infrai capabilities used: sms.batch.send
+Runnable entry points: `scripts/demo.py`
+Verification sources: `tests/test_logistics_sms.py`
+Docs: https://docs.infrai.cc
+Full machine-readable API spec (for AI coding agents): https://docs.infrai.cc/llms.txt
